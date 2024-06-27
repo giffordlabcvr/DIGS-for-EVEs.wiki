@@ -1,5 +1,3 @@
-## Adding to the EVE catalog
-
 If you think you have found an EVE that has not been reported, or has been reported with a non-standard name, you may add it to the catalog.
 
 You will need to know:
