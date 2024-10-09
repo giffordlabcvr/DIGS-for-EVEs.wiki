@@ -1,4 +1,4 @@
-1.  **[[Homr]]**
+1.  **[[Home]]**
 2.  **[[Project Scope]]**
 3.  **[[EVE Nomenclature]]**
 4.  **[[Data Overview]]**
