@@ -1,33 +1,36 @@
- EVE Nomenclature
+EVE Nomenclature
 ----------------
 
-In DIGS-for-EVEs, we apply a systematic nomenclature to endogenous viral elements (EVEs) to ensure a consistent, standardized approach to identifying and discussing these sequences. The EVE IDs are designed to provide detailed information about the origin and characteristics of each element in a concise format. Below, we outline how this nomenclature is constructed and how it should be used in practice.
+In DIGS-for-EVEs, we have applied a systematic approach to naming non-retroviral endogenous viral elements (EVEs), following [a convention developed for endogenous retroviruses (ERVs)](https://doi.org/10.1186/s12977-018-0442-1). This naming convention helps facilitate clear identification, organization, and comparison of EVEs across different species and research contexts.
 
 ### Construction of EVE Nomenclature
 
-Each EVE ID in DIGS-for-EVEs is constructed from a defined set of components, organized to provide information about the virus family, subgroup, host species, and the unique insertion event. The ID components are as follows:
+Each EVE is assigned a unique identifier (ID) composed of three components, separated by hyphens. This ID structure captures the essential characteristics of the EVE, including its viral origin, insertion event, and host species. An example of a typical EVE ID is shown below:
 
-1.  **Classifier**: This component usually denotes the virus family or group from which the EVE derives. For example:
+**`EBLG-Carbovirus.2-Boreoeutheria`**
 
-    -   `ERV` for endogenous retroviruses.
-    -   `eHBV` for endogenous hepadnaviruses.
-    -   `EBLL` for endogenous bornavirus-like L-proteins.
+The components of the EVE ID are as follows:
 
-    Classifiers generally follow established conventions as closely as possible. In the case of segmented viruses, the classifier may also include a gene or segment identifier, such as `EBLN` (endogenous borna-like nucleoprotein).
+1.  **First Component: EVE Type (e.g., `EBLG`)**
 
-2.  **Subgroup and Numeric ID**: This is a composite of two distinct subcomponents:
+    -   Identifies the type of EVE. For example, `EBLG` stands for endogenous borna-like glycoprotein.
+    -   A glossary of EVE types is provided below to clarify these abbreviations.
+2.  **Second Component: Subgroup and Numeric ID (e.g., `Carbovirus.2`)**
 
-    -   The **subgroup** denotes the specific virus subgroup the EVE derives from, such as `Cultervirus`.
-    -   The **numeric ID** is an integer that uniquely identifies the insertion locus associated with the initial germline infection. Orthologous copies in different species retain the same numeric ID to reflect their shared origin.
+    -   **Subgroup:** Represents the taxonomic group of the virus from which the EVE derives, such as `Carbovirus`.
+    -   **Numeric ID:** A unique identifier for the insertion event within the specific EVE category and taxonomic group, with orthologous copies in different species sharing the same number.
+3.  **Third Component: Host Species or Species Group (e.g., `Boreoeutheria`)**
 
-    An example might be: `Cultervirus.10`, where `10` represents the unique insertion event.
+    -   Specifies the host species or species group where the EVE is found.
+    -   For EVEs known to occur in a single species, the full Latin binomial name is used (e.g., *Myotis daubentonii*). If the EVE is found in multiple species, a taxonomic group name is used to represent that range.
 
-3.  **Duplicate ID (if applicable)**: If an EVE sequence has been duplicated within the germline (e.g., via segmental duplication or transposition), an additional 'duplicate ID' is appended to the numeric ID, separated by a period. This indicates multiple copies derived from the same insertion event.
+This structured approach enables precise referencing of EVEs and highlights their evolutionary relationships within and across species.
 
-4.  **Host Species Identifier**: This component specifies the host species in which the EVE occurs. The full scientific name of the host species is used for clarity:
+### Guidelines for Using EVE Nomenclature
 
-    -   For example: `Myotis_daubentonii` for the bat species.
-    -   In contexts where species abbreviations are clear and unambiguous, a shortened form like `MyoDau` may be used.
+#### 1\. Always Use a Complete ID for Initial Reference
+
+When first referencing an EVE, always use the full identifier (ID) to ensure clear and unambiguous communication. For example, a complete ID for an endogenous bornavirus-like L-protein element could be:
 
 An example of a complete EVE ID is:
 
