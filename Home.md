@@ -7,7 +7,7 @@
 
 **Endogenous viral elements (EVEs)** are fragments of viral DNA that have been integrated into the genome of a host organism through ancient infections. Over evolutionary timescales, these viral sequences have become a permanent part of the host's genetic material, providing a unique window into the interactions between viruses and their hosts over millions of years. The study of EVEs offers valuable insights into viral evolution, host-virus co-evolution, and the long-term impacts of viral infections on the genetic diversity of eukaryotes. Because EVEs preserve information about ancient viruses, they provide a kind of **viral fossil record**.
 
-DIGS-for-EVEs is a comprehensive repository designed to collate and organize the EVEs found in eukaryotic genomes.
+The DIGS-for-EVEs repository collates and organizes EVEs found in eukaryotic genomes.
 
 This resource provides a curated catalog of EVE sequences identified from publicly available genome data using the **Database-Integrated Genome Screening (DIGS) Tool**. 
 
