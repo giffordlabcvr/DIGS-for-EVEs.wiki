@@ -1,12 +1,8 @@
-### Overview
-
-* * * * *
+## Overview
 
 In DIGS-for-EVEs, we have applied a systematic approach to naming non-retroviral endogenous viral elements (EVEs), following [a convention developed for endogenous retroviruses (ERVs)](https://doi.org/10.1186/s12977-018-0442-1). This naming convention helps facilitate clear identification, organization, and comparison of EVEs across different species and research contexts.
 
-### Contents
-
-* * * * *
+## Contents
 
 1. [Construction of EVE Nomenclature](#construction-of-eve-nomenclature)
 2. [Guidelines for Using EVE Nomenclature](#guidelines-for-using-eve-nomenclature)
@@ -18,9 +14,7 @@ In DIGS-for-EVEs, we have applied a systematic approach to naming non-retroviral
    - [DNA Viruses & Retroviruses](#dna-viruses--retroviruses)
    - [RNA Viruses](#rna-viruses)
 
-### Construction of EVE Nomenclature
-
-* * * * *
+## Construction of EVE Nomenclature
 
 Each EVE is assigned a unique identifier (ID) composed of three components, separated by hyphens. This ID structure captures the essential characteristics of the EVE, including its viral origin, insertion event, and host species. An example of a typical EVE ID is shown below:
 
@@ -43,11 +37,9 @@ The components of the EVE ID are as follows:
 
 This structured approach enables precise referencing of EVEs and highlights their evolutionary relationships within and across species.
 
-### Guidelines for Using EVE Nomenclature
+## Guidelines for Using EVE Nomenclature
 
-* * * * *
-
-#### 1\. Always Use a Complete ID for Initial Reference
+### 1\. Always Use a Complete ID for Initial Reference
 
 When first referencing an EVE, always use the full identifier (ID) to ensure clear and unambiguous communication. For example, a complete ID for an endogenous bornavirus-like L-protein element could be:
 
@@ -65,7 +57,7 @@ EBLL-Cultervirus.10-MyoDau
 
 Note: For official records, always use the unabbreviated host species name to ensure that the taxonomy is clear and precise.
 
-#### 2\. Abbreviate IDs to Facilitate Clear Discussion
+### 2\. Abbreviate IDs to Facilitate Clear Discussion
 
 While full-form EVE IDs are essential for the initial reference, they can be cumbersome in extended discussions. It is advisable to abbreviate or shorten the IDs once the context has been established.
 
@@ -97,7 +89,7 @@ CV.10-Md
 
 These shortened forms are permissible as long as they unambiguously refer to the specific EVE element in the given context.
 
-#### 3\. Adjust IDs When Referring to EVE Loci Versus EVE Alleles
+### 3\. Adjust IDs When Referring to EVE Loci Versus EVE Alleles
 
 It's essential to distinguish between species-specific copies of an EVE (alleles) and the broader EVE locus shared by orthologous copies in multiple species.
 
@@ -117,9 +109,7 @@ EBLL-CV.10-Myotis
 EBLL-Cultervirus.10
 ```
 
-### Important Considerations
-
-* * * * *
+## Important Considerations
 
 1.  **Taxonomic Assignment:** EVEs were assigned to virus taxonomic groups based on phylogenetic and genomic analysis. When a precise subgroup assignment was not possible, the lowest confidently assigned taxonomic rank was used.
 2.  **Ortholog Grouping:** Numeric IDs were used to group orthologous EVEs, although some relationships may be uncertain. The 'digs_results' table includes BLAST-based confidence scores to help assess these groupings.
