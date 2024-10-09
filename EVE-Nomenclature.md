@@ -1,6 +1,6 @@
 ## Overview
 
-In DIGS-for-EVEs, we have applied a systematic approach to naming non-retroviral endogenous viral elements (EVEs), following [a convention developed for endogenous retroviruses (ERVs)](https://doi.org/10.1186/s12977-018-0442-1). This naming convention helps facilitate clear identification, organization, and comparison of EVEs across different species and research contexts.
+In DIGS-for-EVEs, we have applied a systematic approach to naming non-retroviral endogenous viral elements (EVEs), following [a convention](https://doi.org/10.1186/s12977-018-0442-1) developed for endogenous retroviruses (ERVs). This naming convention helps facilitate clear identification, organization, and comparison of EVEs across different species and research contexts.
 
 ## Contents
 
