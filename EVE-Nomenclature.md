@@ -32,20 +32,6 @@ This structured approach enables precise referencing of EVEs and highlights thei
 
 When first referencing an EVE, always use the full identifier (ID) to ensure clear and unambiguous communication. For example, a complete ID for an endogenous bornavirus-like L-protein element could be:
 
-An example of a complete EVE ID is:
-
-```
-EBLL-Cultervirus.10-Myotis_daubentonii
-```
-
-This ID indicates an endogenous bornavirus-like L-protein element derived from the *Cultervirus* subgroup, found in the bat species *Myotis daubentonii*, with a unique numeric identifier of `10`.
-
-### How to Use EVE Nomenclature
-
-#### 1\. Always Use a Complete ID for Initial Reference
-
-When referencing EVEs, always start by using the full identifier (ID) to provide clear and unambiguous information. For example:
-
 ```
 EBLL-Cultervirus.10-Myotis_daubentonii
 ```
