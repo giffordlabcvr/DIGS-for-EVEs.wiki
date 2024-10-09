@@ -1,6 +1,6 @@
 # DIGS-for-EVEs
 
-<img src="md/dfe-logo.png" align="right" alt="" width="280"/>
+<img src="images/dfe-logo-alt2.png" align="right" alt="" width="280"/>
 
 Welcome to DIGS-for-EVEs - collating the **viral fossil record**!
 
