@@ -1,6 +1,4 @@
-### Focus and Limitations
-
-* * * * *
+## Focus and Limitations
 
 The DIGS-for-EVEs project focuses on the systematic identification and annotation of endogenous viral elements (EVEs) derived from viruses with genome sizes under 30 kilobases. This criterion was chosen to concentrate on virus groups that are most amenable to in silico screening and to minimize the complexity associated with larger viral genomes.
 
