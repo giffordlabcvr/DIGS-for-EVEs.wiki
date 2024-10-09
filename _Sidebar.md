@@ -6,8 +6,7 @@
 4.  **[[Data Overview]]**
 5.  **[[Workflow]]**
 6.  **[[DIGS Screening Files]]**
-7.  **[[Reference Library]]**
-8.  **[[EVE Catalogs]]**
+7.  **[[EVE Catalogs]]**
 
 ## Reference
 
