@@ -114,7 +114,7 @@ EBLL-Cultervirus.10
 1.  **Taxonomic Assignment:** EVEs were assigned to virus taxonomic groups based on phylogenetic and genomic analysis. When a precise subgroup assignment was not possible, the lowest confidently assigned taxonomic rank was used.
 2.  **Ortholog Grouping:** Numeric IDs were used to group orthologous EVEs, although some relationships may be uncertain. The 'digs_results' table includes BLAST-based confidence scores to help assess these groupings.
 3.  **Species Representation:** When an EVE is only found in one species, its full species name is used. For orthologous EVEs across multiple species, a taxonomic group name is provided, with an 'UR' (unranked) designation used if the group cannot be precisely named.
-4.  **ERV Nomenclature:** While this convention is adapted from ERVs, it has not yet been applied to ERV loci within DIGS due to their complexity, representing a future goal for the project.
+4.  **ERV Nomenclature:** While this convention is adapted from ERVs, it has not yet been applied to ERV loci within DIGS-for-EVEs due to the complexity of resolving orthologous relationships for large numbers of ERV insertions, representing a future goal for the project.
 
 
 * * * * *
