@@ -1,4 +1,6 @@
-## Directory Structure
+### Directory Structure
+
+* * * * *
 
 The DIGS-for-EVEs repository is organized to categorize EVE loci based on host species groups, virus subdivisions, and catalog version, as follows: 
 
@@ -14,6 +16,8 @@ DIGS-for-EVEs/
 ```
 
 ### Subdirectories
+
+* * * * *
 
 - `eve/`  
   Contains versioned catalogs of EVE loci.
@@ -36,17 +40,21 @@ DIGS-for-EVEs/
           - `output/`  
             Contains the results and summary of the genome screen.
             
-## Detailed Contents
+### Detailed Contents
 
-### `input/` Directory
+* * * * *
+
+#### `input/` Directory
 
 - Virus polypeptide probe sequences used for screening (FASTA format).
 - Reference protein sequence library used  for classifying hits recovered by screening (FASTA format).
 - Details of the WGS assemblies screened in this project (assembly files are not included due to their large sizes).
 - Control file used with the [DIGS tool](https://giffordlabcvr.github.io/DIGS-tool/) to implement systematic in silico genome screening.
 
-### `output/` Directory
+#### `output/` Directory
   
 - Tables exported from screening databases (includes `digs_results` table with nucleotide sequences of EVE loci).
 - Summary statistics desribing screening results.
 - A catalog of endogenous viral element loci identified within this host group.
+
+* * * * *
