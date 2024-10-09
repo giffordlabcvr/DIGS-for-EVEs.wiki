@@ -15,5 +15,7 @@
 
 1.  **[[EVE Types]]**
 2.  **[[Publications]]**
-3.  **[[Affiliated GLUE Projects]]**
+3.  **[[GLUE Projects]]**
+
+
 
