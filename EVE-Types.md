@@ -1,6 +1,4 @@
-### DNA Viruses & Retroviruses
-
-* * * * *
+## DNA Viruses & Retroviruses
 
 -   **ECV**: Endogenous Circovirus-like Element
 -   **EPV**: Endogenous Parvovirus-like Element
@@ -8,9 +6,7 @@
 -   **eHBV**: Endogenous Hepatitis B Virus
 -   **ciHV**: Chromosomally-Integrated Herpesvirus
 
-### RNA Viruses
-
-* * * * *
+## RNA Viruses
 
 -   **EBLG**: Endogenous Borna-like Glycoprotein
 -   **EBLL**: Endogenous Borna-like L Protein
