@@ -8,8 +8,7 @@
 ## About the Data
 
 1.  **[[Directory Structure]]**
-2.  **[[DIGS Input Files]]**
-3.  **[[DIGS Output Files]]**
+2.  **[[DIGS Input / Output Files]]**
 4.  **[[EVE Catalogs]]**
 
 ## Reference
