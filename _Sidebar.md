@@ -7,10 +7,7 @@
 5.  **[[Workflow]]**
 6.  **[[DIGS Screening Files]]**
 7.  **[[Reference Library]]**
-8.  **[[Case Studies]]**
-9.  **[[Contributing]]**
-10. **[[FAQ]]**
-11. **[[Contact and Support]]**
+8.  **[[EVE Catalogs]]**
 
 ## Reference
 

@@ -1,5 +1,3 @@
-## The EVE Catalogs
-
 Currently, separate EVE catalog files are maintained for vertebrates, invertebrates, plants, and fungi.
 
 ### EVE Catalog File Structure
