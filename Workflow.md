@@ -2,6 +2,8 @@ This page outlines the process used to identify and catalog endogenous viral ele
 
 ### 1\. Genome Screening with DIGS
 
+* * * * *
+
 -   **Objective**: The primary step involves using the Database Integrated Genome Screening (DIGS) tool to systematically screen metazoan genomes for potential EVE sequences.
 -   **Process**:
     -   Input genomic sequences from Whole Genome Shotgun assemblies are scanned using the DIGS tool.
@@ -11,6 +13,8 @@ This page outlines the process used to identify and catalog endogenous viral ele
 
 ### 2\. Phylogenetic Analysis of EVE Sequences
 
+* * * * *
+
 -   **Objective**: To accurately assign EVEs to their respective virus taxonomic groups and investigate their evolutionary relationships.
 -   **Process**:
     -   Candidate EVE sequences identified by DIGS are subjected to phylogenetic analysis.
@@ -18,6 +22,8 @@ This page outlines the process used to identify and catalog endogenous viral ele
     -   Uncertain assignments are made at the lowest confidently assigned taxonomic rank (e.g., family level) when specific subgroups cannot be determined.
 
 ### 3\. Genomic Comparisons to Identify Orthologs
+
+* * * * *
 
 -   **Objective**: To identify orthologous EVE loci across different species and ensure that the same insertion event is consistently annotated.
 -   **Process**:
@@ -27,6 +33,8 @@ This page outlines the process used to identify and catalog endogenous viral ele
 
 ### 4\. Post-Processing and Catalog Creation
 
+* * * * *
+
 -   **Objective**: To transform the initial DIGS-generated database into a comprehensive, curated EVE catalog.
 -   **Process**:
     -   The database is cleaned and structured, with each EVE being named according to the standardized nomenclature.
@@ -34,6 +42,8 @@ This page outlines the process used to identify and catalog endogenous viral ele
     -   The resulting catalog serves as a reference resource, providing detailed information about each EVE's genomic context, taxonomic classification, and evolutionary history.
 
 ### 5\. Utility Scripts for EVE Data Management
+
+* * * * *
 
 -   **Objective**: To provide tools that facilitate interaction with the EVE catalog and help researchers analyze and manage the data.
 -   **Available Tools**:
@@ -43,6 +53,8 @@ This page outlines the process used to identify and catalog endogenous viral ele
 -   **Purpose**: These scripts are intended to support both the project lead and other researchers by providing standardized tools for working with the EVE data.
 
 ### Future Enhancements
+
+* * * * *
 
 -   As new genomic data becomes available and novel viruses are discovered, the workflow will be updated to reflect these advancements.
 -   Ongoing improvements will focus on automating parts of the analysis process, integrating new computational tools, and expanding the scope of the project to include additional virus groups and host species.
