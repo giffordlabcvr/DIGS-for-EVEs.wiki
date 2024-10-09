@@ -4,7 +4,9 @@
 
 **Welcome to DIGS-for-EVEs - collating the viral fossil record!**
 
-DIGS-for-EVEs is a comprehensive repository designed to collate and organize the viral fossil record found in eukaryotic genomes. This resource provides a curated catalog of endogenous viral element (EVE) sequences identified from publicly available genome data using the Database-Integrated Genome Screening (DIGS) approach. DIGS is a powerful tool that allows researchers to systematically screen whole genome sequence (WGS) data in silico, revealing the remnants of ancient viral infections embedded within host genomes.
+DIGS-for-EVEs is a comprehensive repository designed to collate and organize the viral fossil record found in eukaryotic genomes.
+
+This resource provides a curated catalog of endogenous viral element (EVE) sequences identified from publicly available genome data using the Database-Integrated Genome Screening (DIGS) approach. DIGS is a powerful tool that allows researchers to systematically screen whole genome sequence (WGS) data in silico, revealing the remnants of ancient viral infections embedded within host genomes.
 
 ## What is an Endogenous Viral Element (EVE)?
 
