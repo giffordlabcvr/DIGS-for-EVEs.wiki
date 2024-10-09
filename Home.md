@@ -62,6 +62,7 @@ DIGS-for-EVEs is an open-ended and collaborative project that continues to evolv
 As the field of genomics advances, DIGS-for-EVEs will be continuously updated to include the latest data and insights. Stay tuned for updates on newly identified EVEs, revised classifications, and expanded datasets.
 
 
+* * * * *
 
 
 
@@ -71,6 +72,4 @@ As the field of genomics advances, DIGS-for-EVEs will be continuously updated to
 
 
 
-
-WGS assemblies screened in this project were obtained from the National Center for Biotechnology Information's [genome](https://www.ncbi.nlm.nih.gov/genome/) resource.
 
