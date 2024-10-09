@@ -33,3 +33,5 @@ Blanco-Melo, D., R.J. Gifford, and P.D. Bieniasz (2017). **Co-option of an endog
 Ng, M., et al. (2015). **Filovirus receptor NPC1 contributes to species-specific patterns of ebolavirus susceptibility in bats.** *Elife*, 4.
 
 Arriagada, G., and R.J. Gifford (2014). **Parvovirus-derived endogenous viral elements in two South American rodent genomes.** *J Virol* Oct;88(20):12158-62.
+
+* * * * *
