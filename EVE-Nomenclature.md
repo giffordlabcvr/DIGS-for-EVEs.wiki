@@ -44,8 +44,15 @@ This ID indicates an endogenous bornavirus-like L-protein element derived from t
 When referencing EVEs, always start by using the full identifier (ID) to provide clear and unambiguous information. For example:
 
 ```
-
+EBLL-Cultervirus.10-Myotis_daubentonii
 ```
 
+This full ID provides all the necessary details for identifying the EVE, including its virus origin, insertion event, and host species.
+
+In contexts where a focus on specific host species is implied, a slightly abbreviated form can be used:
+
+```
+EBLL-Cultervirus.10-MyoDau
+```
 
 
