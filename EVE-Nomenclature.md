@@ -80,7 +80,60 @@ These shortened forms are permissible as long as they unambiguously refer to the
 
 #### 3\. Adjust IDs When Referring to EVE Loci Versus EVE Alleles
 
-It is crucial to distinguish between species-specific copies of an EVE (referred to as EVE alleles) and the broader EVE locus that may contain orthologous copies across multiple species.
+It's essential to distinguish between species-specific copies of an EVE (alleles) and the broader EVE locus shared by orthologous copies in multiple species.
 
-For example, a species-specific copy might be represented as:
+-   **EVE Alleles:** The species-specific copy should include the host species name:
+
+```
+EBLL-Cultervirus.10-Myotis_daubentonii
+```
+
+-   **EVE Loci:** When referring to the locus itself, shared by multiple species, the host component can be generalized or omitted:
+
+```
+EBLL-CV.10-Myotis
+```
+
+```
+EBLL-Cultervirus.10
+```
+
+### Important Considerations
+
+1.  **Taxonomic Assignment:** EVEs were assigned to virus taxonomic groups based on phylogenetic and genomic analysis. When a precise subgroup assignment was not possible, the lowest confidently assigned taxonomic rank was used.
+2.  **Ortholog Grouping:** Numeric IDs were used to group orthologous EVEs, although some relationships may be uncertain. The 'digs_results' table includes BLAST-based confidence scores to help assess these groupings.
+3.  **Species Representation:** When an EVE is only found in one species, its full species name is used. For orthologous EVEs across multiple species, a taxonomic group name is provided, with an 'UR' (unranked) designation used if the group cannot be precisely named.
+4.  **ERV Nomenclature:** While this convention is adapted from ERVs, it has not yet been applied to ERV loci within DIGS due to their complexity, representing a future goal for the project.
+
+### Glossary of EVE Types
+
+#### DNA Viruses & Retroviruses
+
+-   **ECV**: Endogenous Circovirus-like Element
+-   **EPV**: Endogenous Parvovirus-like Element
+-   **ERV**: Endogenous Retrovirus
+-   **eHBV**: Endogenous Hepatitis B Virus
+-   **ciHV**: Chromosomally-Integrated Herpesvirus
+
+#### RNA Viruses
+
+-   **EBLG**: Endogenous Borna-like Glycoprotein
+-   **EBLL**: Endogenous Borna-like L Protein
+-   **EBLN**: Endogenous Borna-like Nucleoprotein
+-   **EBLM**: Endogenous Borna-like Matrix Protein
+-   **EFLH**: Endogenous Filo-like VP30
+-   **EFLN**: Endogenous Filo-like Nucleoprotein
+-   **EFLL**: Endogenous Filo-like L Protein
+-   **EFLP**: Endogenous Filo-like Phosphoprotein
+-   **ECLL**: Endogenous Chu-like L Protein
+-   **ECLN**: Endogenous Chu-like Nucleoprotein
+-   **ECLM**: Endogenous Chu-like Matrix Protein
+-   **EPLL**: Endogenous Paramyxo-like L Protein
+-   **EPLN**: Endogenous Paramyxo-like Nucleoprotein
+-   **EPLH**: Endogenous Paramyxo-like Hemagglutinin (HA)-Neuraminidase Protein
+-   **EFL**: Endogenous Flavivirus-like Element
+
+
+
+EBLL-Cultervirus.10
 
