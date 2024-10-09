@@ -8,6 +8,15 @@ In DIGS-for-EVEs, we have applied a systematic approach to naming non-retroviral
 
 * * * * *
 
+1. [Construction of EVE Nomenclature](#construction-of-eve-nomenclature)
+2. [Guidelines for Using EVE Nomenclature](#guidelines-for-using-eve-nomenclature)
+   - [Always Use a Complete ID for Initial Reference](#1-always-use-a-complete-id-for-initial-reference)
+   - [Abbreviate IDs for Clear Discussion](#2-abbreviate-ids-for-clear-discussion)
+   - [Adjust IDs When Referring to EVE Loci Versus EVE Alleles](#3-adjust-ids-when-referring-to-eve-loci-versus-eve-alleles)
+3. [Important Considerations](#important-considerations)
+4. [Glossary of EVE Types](#glossary-of-eve-types)
+   - [DNA Viruses & Retroviruses](#dna-viruses--retroviruses)
+   - [RNA Viruses](#rna-viruses)
 
 ### Construction of EVE Nomenclature
 
