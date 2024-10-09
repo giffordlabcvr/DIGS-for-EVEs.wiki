@@ -4,7 +4,7 @@
 
 The DIGS-for-EVEs project focuses on the systematic identification and annotation of endogenous viral elements (EVEs) derived from viruses with genome sizes under 30 kilobases. This criterion was chosen to concentrate on virus groups that are most amenable to in silico screening and to minimize the complexity associated with larger viral genomes.
 
--   **Viruses Included:** The project primarily targets RNA viruses, single-stranded DNA (ssDNA) viruses, and other small genome viruses that integrate into host genomes. These viruses often leave behind traces in the form of EVEs, which can be identified and analyzed using computational methods.
+-   **Viruses Included:** The project  targets RNA viruses, single-stranded DNA (ssDNA) viruses, and other small genome viruses that integrate into host genomes. These viruses often leave behind traces in the form of EVEs, which can be identified and analyzed using computational methods.
 
 -   **Viruses Excluded:** Large genome viruses, such as poxviruses and other double-stranded DNA (dsDNA) viruses, are currently excluded from the scope of this project due to their genome size exceeding 30 kilobases. The complexity of these larger viral genomes makes them less tractable for the high-throughput analysis methods employed in this study.
 
