@@ -46,7 +46,7 @@ EBLL-Cultervirus.10-MyoDau
 
 Note: For official records, always use the unabbreviated host species name to ensure that the taxonomy is clear and precise.
 
-#### 1\. Abbreviate IDs to Facilitate Clear Discussion
+#### 2\. Abbreviate IDs to Facilitate Clear Discussion
 
 While full-form EVE IDs are essential for the initial reference, they can be cumbersome in extended discussions. It is advisable to abbreviate or shorten the IDs once the context has been established.
 
