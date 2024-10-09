@@ -9,7 +9,7 @@
 
 The DIGS-for-EVEs repository collates and organizes EVEs found in eukaryotic genomes.
 
-This resource provides a curated catalog of EVE sequences identified from publicly available genome data using the **Database-Integrated Genome Screening (DIGS) Tool**. 
+This resource provides a curated catalog of EVE sequences identified from publicly available genome data using the **[Database-Integrated Genome Screening (DIGS) Tool](https://giffordlabcvr.github.io/DIGS-tool/)**. 
 
 ## Project Goals
 
@@ -21,7 +21,7 @@ DIGS-for-EVEs aims to make the viral fossil record more accessible to researcher
 
 ## Key Features
 
--   **Systematic Identification**: EVEs in this catalog were identified using [DIGS](https://giffordlabcvr.github.io/DIGS-tool/), a high-throughput computational approach that can be used to systematically screen WGS data for viral sequences, capturing hits in a relational database.
+-   **Systematic Identification**: EVEs in this catalog were identified using **Database-Integrated Genome Screening (DIGS)**, a high-throughput computational approach that can be used to systematically screen WGS data for viral sequences, capturing hits in a relational database.
 -   **Curated Annotations**: Each EVE is annotated with information about its viral origin, host species, genomic location, and evolutionary relationships.
 -   **Phylogenetic Analysis**: In-depth phylogenetic investigations were conducted to classify EVEs into appropriate virus taxonomic groups and to reveal their evolutionary history.
 -   **Ortholog Detection**: Comparative genomic analysis was performed to identify orthologous EVE loci in different species, enhancing our understanding of their evolutionary significance.
