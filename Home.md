@@ -4,13 +4,11 @@
 
 **Welcome to DIGS-for-EVEs - collating the viral fossil record!**
 
-DIGS-for-EVEs is a comprehensive repository designed to collate and organize the viral fossil record found in eukaryotic genomes.
+**Endogenous viral elements (EVEs)** are fragments of viral DNA that have been integrated into the genome of a host organism through ancient infections. Over evolutionary timescales, these viral sequences have become a permanent part of the host's genetic material, providing a unique window into the interactions between viruses and their hosts over millions of years. The study of EVEs offers valuable insights into viral evolution, host-virus co-evolution, and the long-term impacts of viral infections on the genetic diversity of eukaryotes. Because EVEs preserve information about ancient viruses, they provide a kind of **viral fossil record**.
+
+DIGS-for-EVEs is a comprehensive repository designed to collate and organize the EVEs found in eukaryotic genomes.
 
 This resource provides a curated catalog of endogenous viral element (EVE) sequences identified from publicly available genome data using the Database-Integrated Genome Screening (DIGS) approach. DIGS is a powerful tool that allows researchers to systematically screen whole genome sequence (WGS) data in silico, revealing the remnants of ancient viral infections embedded within host genomes.
-
-## What is an Endogenous Viral Element (EVE)?
-
-**Endogenous viral elements (EVEs)** are fragments of viral DNA that have been integrated into the genome of a host organism through ancient infections. Over evolutionary timescales, these viral sequences have become a permanent part of the host's genetic material, providing a unique window into the interactions between viruses and their hosts over millions of years. The study of EVEs offers valuable insights into viral evolution, host-virus co-evolution, and the long-term impacts of viral infections on the genetic diversity of eukaryotes.
 
 ## Project Goals
 
