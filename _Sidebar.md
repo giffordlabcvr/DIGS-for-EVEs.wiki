@@ -9,7 +9,11 @@
 
 1.  **[[Directory Structure]]**
 2.  **[[DIGS Input / Output]]**
-4.  **[[EVE Catalogs]]**
+3.  **[[EVE Catalogs]]**
+
+## About the Scripts
+
+
 
 ## Reference
 
