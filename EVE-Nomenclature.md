@@ -55,4 +55,42 @@ In contexts where a focus on specific host species is implied, a slightly abbrev
 EBLL-Cultervirus.10-MyoDau
 ```
 
+Note: For official records, always use the unabbreviated host species name to ensure that the taxonomy is clear and precise.
+2. Abbreviate IDs to Facilitate Clear Discussion
+
+While full-form EVE IDs are essential for the initial reference, they can be cumbersome in extended discussions. It is advisable to abbreviate or shorten the IDs once the context has been established.
+
+Examples of abbreviations:
+
+* If the genus Cultervirus is referred to as CV, the ID can be shortened to:
+
+```
+EBLL-CV.10-MyoDau
+```
+
+* Further compression can occur if a two-letter abbreviation like `Md` is sufficient to identify the host species:
+
+```
+EBLL-Cultervirus.10-Md
+```
+
+* In discussions specifically about EBLL elements, the classifier can be omitted if it becomes redundant:
+
+```
+CV.10-MyoDau
+```
+
+or
+
+```
+CV.10-Md
+```
+
+These shortened forms are permissible as long as they unambiguously refer to the specific EVE element in the given context.
+
+#### 3\. Adjust IDs When Referring to EVE Loci Versus EVE Alleles
+
+It is crucial to distinguish between species-specific copies of an EVE (referred to as EVE alleles) and the broader EVE locus that may contain orthologous copies across multiple species.
+
+For example, a species-specific copy might be represented as:
 
