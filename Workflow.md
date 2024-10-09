@@ -37,9 +37,11 @@ This page outlines the process used to identify and catalog endogenous viral ele
 
 -   **Objective**: To transform the initial DIGS-generated database into a comprehensive, curated EVE catalog.
 -   **Process**:
-    -   The database is cleaned and structured, with each EVE being named according to the standardized nomenclature.
-    -   Additional metadata, such as phylogenetic analysis results and ortholog group information, is incorporated into the catalog.
-    -   The resulting catalog serves as a reference resource, providing detailed information about each EVE's genomic context, taxonomic classification, and evolutionary history.
+    -   The 'digs-results' database table is filtered using a bit-score cut-off.
+    -   Additional metadata, such as phylogenetic analysis results and ortholog group information, is incorporated into the table.
+    -   Each is being named according to the standardized nomenclature.
+
+The resulting catalog serves as a reference resource, providing detailed information about each EVE's genomic context, taxonomic classification, and evolutionary history.
 
 ### 5\. Utility Scripts for EVE Data Management
 
