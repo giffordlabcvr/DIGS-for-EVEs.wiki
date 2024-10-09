@@ -1,5 +1,3 @@
-## References
-
 Investigations of data generated in this project have been reported in the following open access publications:
 
 Blanco-Melo, D., et al. (2024). **A novel approach to exploring the dark genome and its application to mapping of the vertebrate virus fossil record.** *Genome Biology*, 25, Article number: 120.
