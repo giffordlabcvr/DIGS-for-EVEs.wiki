@@ -6,7 +6,7 @@ The DIGS-for-EVEs project focuses on the systematic identification and annotatio
 
 -   **Viruses Excluded:** Large genome viruses, such as poxviruses and other large double-stranded DNA (dsDNA) viruses, are currently excluded from the scope of this project due to their genome size exceeding 30 kilobases. The complexity of these larger viral genomes makes them less tractable for the high-throughput analysis methods employed in this study.
 
--   **Host Species Included:** So far the project has focussed on multicellular eukaryotes. Only data from anmals have been published at this point.
+-   **Host Species Included:** So far the project has focussed on multicellular eukaryotes. Only data from animals have been published at this point.
 
 
 ## Evolution of the Project Scope
