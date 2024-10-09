@@ -1,3 +1,7 @@
+# DIGS-for-EVEs
+
+<img src="md/dfe-logo.png" align="right" alt="" width="280"/>
+
 Welcome to DIGS-for-EVEs - collating the **viral fossil record**!
 
 This repository contains an organised catalog of endogenous viral element (EVE) sequences recovered from published genome sequence data via database-integrated genome screening (DIGS). DIGS is an approach for systematically screening whole genome sequence (WGS) data in silico. 
