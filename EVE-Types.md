@@ -1,5 +1,3 @@
-## Glossary of EVE Types
-
 ### DNA Viruses & Retroviruses
 
 * * * * *
@@ -12,6 +10,7 @@
 
 ### RNA Viruses
 
+* * * * *
 
 -   **EBLG**: Endogenous Borna-like Glycoprotein
 -   **EBLL**: Endogenous Borna-like L Protein
