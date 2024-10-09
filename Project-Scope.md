@@ -6,9 +6,7 @@ The DIGS-for-EVEs project focuses on the systematic identification and annotatio
 
 -   **Viruses Excluded:** Large genome viruses, such as poxviruses and other double-stranded DNA (dsDNA) viruses, are currently excluded from the scope of this project due to their genome size exceeding 30 kilobases. The complexity of these larger viral genomes makes them less tractable for the high-throughput analysis methods employed in this study.
 
-### Evolution of the Project Scope
-
-* * * * *
+## Evolution of the Project Scope
 
 The scope of DIGS-for-EVEs is expected to evolve as the field of genomics advances and new data become available. Several factors contribute to this open-ended nature:
 
@@ -33,7 +31,7 @@ The project's expansion strategy involves a phased approach to broaden the range
 -   Refine the criteria for identifying EVEs to improve accuracy in distinguishing them from other genomic elements, such as transposons and host gene sequences.
 -   Increase the taxonomic breadth of the host species included in the study, incorporating more diverse groups of eukaryotes.
 
-### Future Directions
+## Future Directions
 
 DIGS-for-EVEs is designed as a long-term project with the flexibility to adapt to the changing landscape of viral and genomic research. Our focus will continue to be on providing a comprehensive and organized collection of EVE data that serves as a valuable resource for researchers studying viral evolution, host-virus co-evolution, and the impact of ancient viral infections on modern genomes.
 
@@ -41,6 +39,3 @@ DIGS-for-EVEs is designed as a long-term project with the flexibility to adapt t
 -   **Community Contributions:** We welcome contributions from researchers around the world to help expand and refine the dataset. Collaboration is encouraged to ensure that the resource remains relevant and up-to-date.
 
 * * * * *
-
-### Why Focus on EVEs?
-
