@@ -11,7 +11,7 @@ This page provides descriptions of and links to DIGS input and output files.
 
 ### Nonretroviral Output
 
-* DIGS results raw table
+* [DIGS results raw table](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/nonretroviral/version-1.0/output/eve-catalog/eve-nonrv-vertebrata-v1.0.tsv)
 * [DIGS database dump file](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/nonretroviral/version-1.0/output/db-export)
 * EVE catalog
 * EVE FASTA 
