@@ -11,6 +11,11 @@ This page provides descriptions of and links to DIGS input and output files.
 
 ### Output
 
+* DIGS results raw table
+* DIGS database dump file 
+* EVE catalog
+* EVE FASTA 
+
 ## Invertebrates
 
 ### Input
