@@ -2,14 +2,16 @@ This page provides descriptions of and links to DIGS input and output files.
 
 ## Vertebrates
 
-### Input 
+### Nonretroviral
+
+#### Input 
 
 * [Probes used](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/probes)
 * [Reference libraries](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/references)
 * [Target database](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/targets)
 * [Control file](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/eve_vertebrates.ctl)
 
-### Output
+#### Output
 
 * DIGS results raw table
 * DIGS database dump file 
