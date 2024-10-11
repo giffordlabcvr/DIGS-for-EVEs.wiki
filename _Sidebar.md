@@ -5,7 +5,7 @@
 3.  **[[EVE Nomenclature]]**
 4.  **[[Workflow]]**
 
-## About the Data
+## Data
 
 1.  **[[Directory Structure]]**
 2.  **[[DIGS Input / Output]]**
