@@ -5,8 +5,7 @@ This page provides descriptions of and links to DIGS input and output files.
 ### Input 
 
 * [Probes used](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/probes)
-* Reference library (viruses only)
-* Reference library (EVEs only)
+* [Reference libraries](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/references)
 * Control file
 
 ### Output
