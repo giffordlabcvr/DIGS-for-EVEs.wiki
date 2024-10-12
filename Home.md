@@ -2,6 +2,7 @@
 
 <img src="images/dfe-logo-alt2.png" align="right" alt="" width="340"/>
 
+<br>
 
 **Welcome to DIGS-for-EVEs - collating the viral fossil record!**
 
