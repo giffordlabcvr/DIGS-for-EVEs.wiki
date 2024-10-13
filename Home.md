@@ -10,7 +10,9 @@ Endogenous viral elements (EVEs) are viral DNA fragments that have become perman
 
 Studying EVEs sheds light on viral evolution, host-virus co-evolution, and the long-term influence of viral infections on the genetic diversity of eukaryotes.
 
-The DIGS-for-EVEs repository offers a meticulously curated catalog of EVE sequences identified from publicly available genomic data, using the **[Database-Integrated Genome Screening (DIGS) Tool](https://giffordlabcvr.github.io/DIGS-tool/)**. By providing organized, accessible data, DIGS-for-EVEs aims to support research into the evolutionary history of viruses and their lasting genetic impact on their hosts.
+The DIGS-for-EVEs repository offers a meticulously curated catalog of EVE sequences identified from publicly available genomic data, using the **[Database-Integrated Genome Screening (DIGS) Tool](https://giffordlabcvr.github.io/DIGS-tool/)**.
+
+By providing organized, accessible data, DIGS-for-EVEs aims to support research into the evolutionary history of viruses and their lasting genetic impact on their hosts.
 
 ## Project Goals
 
