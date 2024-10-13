@@ -47,7 +47,7 @@ The DIGS-for-EVEs repository includes a collection of utility scripts designed t
 
 -   **Namespace Management**: Easily view the used and available namespaces for EVEs to understand their naming conventions.
 -   **Data Querying**: Efficiently extract specific information from the catalog based on user-defined criteria.
--   **Phylogenetic Analysis Tools**: Streamline the process of performing phylogenetic analysis on EVE sequences.
+
 
 ## Why Study EVEs?
 
