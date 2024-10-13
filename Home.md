@@ -4,13 +4,11 @@
 
 <br>
 
-**Welcome to DIGS-for-EVEs - collating the viral fossil record!**
+**Welcome to DIGS-for-EVEs: Revealing the Viral Fossil Record**
 
-**Endogenous viral elements (EVEs)** are fragments of viral DNA that have been integrated into the genome of a host organism through ancient infections. Over evolutionary timescales, these viral sequences have become a permanent part of the host's genetic material, providing a unique window into the interactions between viruses and their hosts over millions of years. The study of EVEs offers valuable insights into viral evolution, host-virus co-evolution, and the long-term impacts of viral infections on the genetic diversity of eukaryotes. Because EVEs preserve information about ancient viruses, they provide a kind of **viral fossil record**.
+Endogenous viral elements (EVEs) are viral DNA fragments that have become permanently integrated into the genomes of host organisms as a result of ancient viral infections, and are inherited across generations. Many of these sequences are millions of years old, and these ancient viral remnants effectively serve as a “viral fossil record,” preserving invaluable information about past viral lineages and the historical interactions between viruses and their hosts. Studying EVEs sheds light on viral evolution, host-virus co-evolution, and the long-term influence of viral infections on the genetic diversity of eukaryotes.
 
-The DIGS-for-EVEs repository collates and organizes EVEs found in eukaryotic genomes.
-
-This resource provides a curated catalog of EVE sequences identified from publicly available genome data using the **[Database-Integrated Genome Screening (DIGS) Tool](https://giffordlabcvr.github.io/DIGS-tool/)**. 
+The DIGS-for-EVEs repository offers a meticulously curated catalog of EVE sequences identified from publicly available genomic data, using the **[Database-Integrated Genome Screening (DIGS) Tool](https://giffordlabcvr.github.io/DIGS-tool/)**. By providing organized, accessible data, DIGS-for-EVEs supports research into the evolutionary history of viruses and their lasting genetic impact on their hosts.
 
 ## Project Goals
 
