@@ -16,9 +16,9 @@ Dennis, T.P.W., et al. (2019). **The evolution, distribution and diversity of en
 
 Callaway HM, et al. (2019). **Examination and reconstruction of three ancient endogenous parvovirus capsid protein gene remnants found in rodent genomes.** *J Virol* Mar 5;93(6). 
 
-Pénzes, J.J., et al. (2019). **An ancient lineage of highly divergent parvoviruses infects both vertebrate and invertebrate hosts.** *Viruses*, 2019. 11(6). [https://doi.org/10.3390/v11060504](https://doi.org/10.3390/v11060504)
+Pénzes, J.J., et al. (2019). **An ancient lineage of highly divergent parvoviruses infects both vertebrate and invertebrate hosts.** *Viruses*, 2019. 11(6). 
 
-Valencia-Herrera, I., et al. (2019). **Molecular properties and evolutionary origins of a parvovirus-derived myosin fusion gene in Guinea pigs.** *J Virol* 93(17). [https://doi.org/10.1128/JVI.00365-19](https://doi.org/10.1128/JVI.00365-19)
+Valencia-Herrera, I., et al. (2019). **Molecular properties and evolutionary origins of a parvovirus-derived myosin fusion gene in Guinea pigs.** *J Virol* 93(17). 
 
 Dennis, T.P.W., et al. (2018). **Insights into circovirus host range from the genomic fossil record.** *J Virol*, 92(16). [https://doi.org/10.1128/JVI.00145-18](https://doi.org/10.1128/JVI.00145-18)
 
