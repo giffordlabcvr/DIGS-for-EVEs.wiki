@@ -46,7 +46,7 @@ Researchers and scientists can use the DIGS-for-EVEs catalog as a reference reso
 The DIGS-for-EVEs repository includes a collection of utility scripts designed to help researchers interact with the EVE catalog and perform data analysis tasks. These scripts offer functionalities such as:
 
 -   **Namespace Management**: Easily view the used and available namespaces for EVEs to understand their naming conventions.
--   **Data Querying**: Efficiently extract specific information from the catalog based on user-defined criteria.
+-   **Data Querying**: Efficiently extract specific information from DIGS databases using previously constructed SQL queries.
 
 
 ## Why Study EVEs?
