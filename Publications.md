@@ -1,6 +1,6 @@
 The findings of **DIGS-for-EVEs** have been reported in the following open access publications:
 
-Blanco-Melo, D., et al. (2024). **A novel approach to exploring the dark genome and its application to mapping of the vertebrate virus fossil record.** *Genome Biology*, 25, Article number: 120. [https://doi.org/10.1186/s13059-024-03062-0](https://doi.org/10.1186/s13059-024-03062-0)
+Blanco-Melo, D., et al. (2024). **A novel approach to exploring the dark genome and its application to mapping of the vertebrate virus fossil record.** *Genome Biology*, 25, Article number: 120. 
 
 Bravo A, et al. (2023). **Antiviral ectivity of an endogenous parvoviral element.** *Viruses*, 2023 Jun 23;15(7):1420. [https://doi.org/10.3390/v15071420](https://doi.org/10.3390/v15071420)
 
@@ -14,7 +14,7 @@ Hildebrandt, E., et al. (2020). **Evolution of dependoparvoviruses across geolog
 
 Dennis, T.P.W., et al. (2019). **The evolution, distribution and diversity of endogenous circoviral elements in vertebrate genomes.** *Virus Res*, 262: p. 15-23. [https://doi.org/10.1016/j.virusres.2018.04.020](https://doi.org/10.1016/j.virusres.2018.04.020)
 
-Callaway HM, et al. (2019). **Examination and reconstruction of three ancient endogenous parvovirus capsid protein gene remnants found in rodent genomes.** *J Virol* Mar 5;93(6). [https://doi.org/10.1128/JVI.01910-18](https://doi.org/10.1128/JVI.01910-18)
+Callaway HM, et al. (2019). **Examination and reconstruction of three ancient endogenous parvovirus capsid protein gene remnants found in rodent genomes.** *J Virol* Mar 5;93(6). 
 
 Pénzes, J.J., et al. (2019). **An ancient lineage of highly divergent parvoviruses infects both vertebrate and invertebrate hosts.** *Viruses*, 2019. 11(6). [https://doi.org/10.3390/v11060504](https://doi.org/10.3390/v11060504)
 
@@ -32,6 +32,5 @@ Blanco-Melo, D., R.J. Gifford, and P.D. Bieniasz (2017). **Co-option of an endog
 
 Ng, M., et al. (2015). **Filovirus receptor NPC1 contributes to species-specific patterns of ebolavirus susceptibility in bats.** *Elife*, 4. [https://doi.org/10.7554/eLife.11785](https://doi.org/10.7554/eLife.11785)
 
-Arriagada, G., and R.J. Gifford (2014). **Parvovirus-derived endogenous viral elements in two South American rodent genomes.** *J Virol* Oct;88(20):12158-62. [https://doi.org/10.1128/JVI.01773-14](https://doi.org/10.1128/JVI.01773-14)
-
+Arriagada, G., and R.J. Gifford (2014). **Parvovirus-derived endogenous viral elements in two South American rodent genomes.** *J Virol* Oct;88(20):12158-62
 * * * * *
