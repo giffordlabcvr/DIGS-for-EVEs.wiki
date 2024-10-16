@@ -12,7 +12,7 @@ Lytras, S., G. Arriagada, and R.J. Gifford. (2021). **Ancient evolution of hepad
 
 Hildebrandt, E., et al. (2020). **Evolution of dependoparvoviruses across geological timescales-implications for design of AAV-based gene therapy vectors.** *Virus Evol* 6(2): p. veaa043. [https://doi.org/10.1093/ve/veaa043](https://doi.org/10.1093/ve/veaa043)
 
-Dennis, T.P.W., et al. (2019). **The evolution, distribution and diversity of endogenous circoviral elements in vertebrate genomes.** *Virus Res*, 262: p. 15-23. 
+Dennis, T.P.W., et al. (2019). **The evolution, distribution and diversity of endogenous circoviral elements in vertebrate genomes.** *[Virus Res](https://doi.org/10.1016/j.virusres.2018.03.014)*, 262: p. 15-23. 
 
 Callaway HM, et al. (2019). **Examination and reconstruction of three ancient endogenous parvovirus capsid protein gene remnants found in rodent genomes.** *J Virol* Mar 5;93(6). 
 
