@@ -6,9 +6,9 @@ Bravo A, et al. (2023). **Antiviral ectivity of an endogenous parvoviral element
 
 Campbell, M.A., et al. (2022). **Comparative analysis reveals the long-term coevolutionary history of parvoviruses and vertebrates.** *[PLoS Biol](https://doi.org/10.1371/journal.pbio.3001867)*, 20(11): p. e3001867.
 
-Bamford, C.G.G., et al. (2022). **Comparative analysis of genome-encoded viral sequences reveals the evolutionary history of flavivirids (family *Flaviviridae*).** *Virus Evol*, 8(2): p. veac085. [https://doi.org/10.1093/ve/veac085](https://doi.org/10.1093/ve/veac085)
+Bamford, C.G.G., et al. (2022). **Comparative analysis of genome-encoded viral sequences reveals the evolutionary history of flavivirids (family *Flaviviridae*).** *[Virus Evol]((https://doi.org/10.1093/ve/veac085))*, 8(2): p. veac085.
 
-Lytras, S., G. Arriagada, and R.J. Gifford. (2021). **Ancient evolution of hepadnaviral paleoviruses and their impact on host genomes.** *Virus Evol*, 7(1): p. veab012. [https://doi.org/10.1093/ve/veab012](https://doi.org/10.1093/ve/veab012)
+Lytras, S., G. Arriagada, and R.J. Gifford. (2021). **Ancient evolution of hepadnaviral paleoviruses and their impact on host genomes.** *[Virus Evol](https://doi.org/10.1093/ve/veab012)*, 7(1): p. veab012.
 
 Hildebrandt, E., et al. (2020). **Evolution of dependoparvoviruses across geological timescales-implications for design of AAV-based gene therapy vectors.** *Virus Evol* 6(2): p. veaa043. [https://doi.org/10.1093/ve/veaa043](https://doi.org/10.1093/ve/veaa043)
 
