@@ -24,7 +24,7 @@ Dennis, T.P.W., et al. (2018). **Insights into circovirus host range from the ge
 
 Pénzes, J.J., et al. (2018). **Endogenous amdoparvovirus-related elements reveal insights into the biology and evolution of vertebrate parvoviruses.** *Virus Evol*, 4(2): p. vey026. [https://doi.org/10.1093/ve/vey026](https://doi.org/10.1093/ve/vey026)
 
-Blanco-Melo, D., R.J. Gifford, and P.D. Bieniasz (2018). **Reconstruction of a replication-competent ancestral murine endogenous retrovirus-L.** *[Retrovirology](ttps://doi.org/10.1186/s12977-018-0416-3)*, 15(1): p. 34. 
+Blanco-Melo, D., R.J. Gifford, and P.D. Bieniasz (2018). **Reconstruction of a replication-competent ancestral murine endogenous retrovirus-L.** *[Retrovirology](https://doi.org/10.1186/s12977-018-0416-3)*, 15(1): p. 34. 
 
 Souza, W.M., et al. (2017). **Chapparvoviruses occur in at least three vertebrate classes and have a broad biogeographic distribution.** *J Gen Virol*, 98(2): p. 225-229. 
 
