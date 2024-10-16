@@ -1,10 +1,10 @@
 The findings of **DIGS-for-EVEs** have been reported in the following open access publications:
 
-Blanco-Melo, D., et al. (2024). **A novel approach to exploring the dark genome and its application to mapping of the vertebrate virus fossil record.** *Genome Biology*, 25, Article number: 120. 
+Blanco-Melo, D., et al. (2024). **A novel approach to exploring the dark genome and its application to mapping of the vertebrate virus fossil record.** *[Genome Biology](https://doi.org/10.1186/s13059-024-03258-y)*, 25, Article number: 120. 
 
-Bravo A, et al. (2023). **Antiviral ectivity of an endogenous parvoviral element.** *Viruses*, 2023 Jun 23;15(7):1420. [https://doi.org/10.3390/v15071420](https://doi.org/10.3390/v15071420)
+Bravo A, et al. (2023). **Antiviral ectivity of an endogenous parvoviral element.** *[Viruses](https://doi.org/10.3390/v15071420)*, 2023 Jun 23;15(7):1420.
 
-Campbell, M.A., et al. (2022). **Comparative analysis reveals the long-term coevolutionary history of parvoviruses and vertebrates.** *PLoS Biol*, 20(11): p. e3001867. [https://doi.org/10.1371/journal.pbio.3001867](https://doi.org/10.1371/journal.pbio.3001867)
+Campbell, M.A., et al. (2022). **Comparative analysis reveals the long-term coevolutionary history of parvoviruses and vertebrates.** *[PLoS Biol](https://doi.org/10.1371/journal.pbio.3001867)*, 20(11): p. e3001867.
 
 Bamford, C.G.G., et al. (2022). **Comparative analysis of genome-encoded viral sequences reveals the evolutionary history of flavivirids (family *Flaviviridae*).** *Virus Evol*, 8(2): p. veac085. [https://doi.org/10.1093/ve/veac085](https://doi.org/10.1093/ve/veac085)
 
