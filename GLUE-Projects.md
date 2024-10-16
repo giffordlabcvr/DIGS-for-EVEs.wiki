@@ -11,15 +11,15 @@ The integration of EVE data into GLUE projects offers researchers the unique opp
 
 The following GLUE projects, developed in the Gifford lab, focus on different groups of viruses, incorporating EVE sequences to provide deeper insights into viral evolution:
 
--   **Parvovirus-GLUE**: A comprehensive resource for the comparative analysis of parvoviruses, integrating both modern parvovirus sequences and EVEs to examine host-virus interactions over evolutionary time.
+-   **[Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE)**: A comprehensive resource for the comparative analysis of parvoviruses, integrating both modern parvovirus sequences and EVEs to examine host-virus interactions over evolutionary time.
 
--   **Flavivirus-GLUE**: Supporting genomic analyses of flaviviruses, this project also incorporates EVEs, helping to explore the long-term evolutionary history of this important viral family.
+-   **[Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-GLUE)**: Supporting genomic analyses of flaviviruses, this project also incorporates EVEs, helping to explore the long-term evolutionary history of this important viral family.
 
--   **Hepadnavirus-GLUE**: Focused on the Hepadnaviridae family, this project includes EVE sequences that provide insights into the ancient evolution of hepadnaviruses, helping to understand viral persistence and host adaptation.
+-   **[Hepadnavirus-GLUE](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE)**: Focused on the Hepadnaviridae family, this project includes EVE sequences that provide insights into the ancient evolution of hepadnaviruses, helping to understand viral persistence and host adaptation.
 
--   **CRESS-GLUE**: A project targeting circular Rep-encoding single-stranded (CRESS) DNA viruses, facilitating the study of their evolution across hosts and environments, with an extension for incorporating EVEs.
+-   **[CRESS-GLUE](https://github.com/giffordlabcvr/CRESS-GLUE)**: A project targeting circular Rep-encoding single-stranded (CRESS) DNA viruses, facilitating the study of their evolution across hosts and environments, with an extension for incorporating EVEs.
 
--   **Filovirus-GLUE**: Focused on filoviruses, such as Ebola and Marburg viruses, this project integrates EVEs to investigate the deep evolutionary roots of this viral family and their co-evolution with vertebrate hosts.
+-   **[Filovirus-GLUE](https://github.com/giffordlabcvr/Filovirus-GLUE)**: Focused on filoviruses, such as Ebola and Marburg viruses, this project integrates EVEs to investigate the deep evolutionary roots of this viral family and their co-evolution with vertebrate hosts.
 
 ### Expanding the Reach of Viral Genomic Analysis
 
