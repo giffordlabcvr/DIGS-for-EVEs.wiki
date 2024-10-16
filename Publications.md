@@ -14,7 +14,7 @@ Hildebrandt, E., et al. (2020). **Evolution of dependoparvoviruses across geolog
 
 Dennis, T.P.W., et al. (2019). **The evolution, distribution and diversity of endogenous circoviral elements in vertebrate genomes.** *[Virus Res](https://doi.org/10.1016/j.virusres.2018.03.014)*, 262: p. 15-23. 
 
-Callaway HM, et al. (2019). **Examination and reconstruction of three ancient endogenous parvovirus capsid protein gene remnants found in rodent genomes.** *J Virol* Mar 5;93(6). 
+Callaway HM, et al. (2019). **Examination and reconstruction of three ancient endogenous parvovirus capsid protein gene remnants found in rodent genomes.** *[J Virol](https://doi.org/10.1128/JVI.01542-18)* Mar 5;93(6). 
 
 Pénzes, J.J., et al. (2019). **An ancient lineage of highly divergent parvoviruses infects both vertebrate and invertebrate hosts.** *Viruses*, 2019. 11(6). 
 
