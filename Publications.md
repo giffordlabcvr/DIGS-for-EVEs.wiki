@@ -10,7 +10,7 @@ Bamford, C.G.G., et al. (2022). **Comparative analysis of genome-encoded viral s
 
 Lytras, S., G. Arriagada, and R.J. Gifford. (2021). **Ancient evolution of hepadnaviral paleoviruses and their impact on host genomes.** *[Virus Evol](https://doi.org/10.1093/ve/veab012)*, 7(1): p. veab012.
 
-Hildebrandt, E., et al. (2020). **Evolution of dependoparvoviruses across geological timescales-implications for design of AAV-based gene therapy vectors.** *Virus Evol* 6(2): p. veaa043. [https://doi.org/10.1093/ve/veaa043](https://doi.org/10.1093/ve/veaa043)
+Hildebrandt, E., et al. (2020). **Evolution of dependoparvoviruses across geological timescales-implications for design of AAV-based gene therapy vectors.** *[Virus Evol](https://doi.org/10.1093/ve/veaa043)* 6(2): p. veaa043. 
 
 Dennis, T.P.W., et al. (2019). **The evolution, distribution and diversity of endogenous circoviral elements in vertebrate genomes.** *[Virus Res](https://doi.org/10.1016/j.virusres.2018.03.014)*, 262: p. 15-23. 
 
