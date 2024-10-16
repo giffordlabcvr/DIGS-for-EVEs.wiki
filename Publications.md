@@ -26,7 +26,7 @@ Pénzes, J.J., et al. (2018). **Endogenous amdoparvovirus-related elements revea
 
 Blanco-Melo, D., R.J. Gifford, and P.D. Bieniasz (2018). **Reconstruction of a replication-competent ancestral murine endogenous retrovirus-L.** *[Retrovirology](https://doi.org/10.1186/s12977-018-0416-3)*, 15(1): p. 34. 
 
-Souza, W.M., et al. (2017). **Chapparvoviruses occur in at least three vertebrate classes and have a broad biogeographic distribution.** *J Gen Virol*, 98(2): p. 225-229. 
+Souza, W.M., et al. (2017). **Chapparvoviruses occur in at least three vertebrate classes and have a broad biogeographic distribution.** *[J Gen Virol](https://doi.org/10.1099/jgv.0.000671)*, 98(2): p. 225-229. 
 
 Blanco-Melo, D., R.J. Gifford, and P.D. Bieniasz (2017). **Co-option of an endogenous retrovirus envelope for host defense in hominid ancestors.** *[Elife](https://doi.org/10.7554/eLife.22519)*, 6.
 
