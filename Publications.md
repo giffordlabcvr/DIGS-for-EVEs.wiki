@@ -18,7 +18,7 @@ Callaway HM, et al. (2019). **Examination and reconstruction of three ancient en
 
 Pénzes, J.J., et al. (2019). **An ancient lineage of highly divergent parvoviruses infects both vertebrate and invertebrate hosts.** *[Viruses](https://doi.org/10.3390/v11060525)*, 2019. 11(6). 
 
-Valencia-Herrera, I., et al. (2019). **Molecular properties and evolutionary origins of a parvovirus-derived myosin fusion gene in Guinea pigs.** *J Virol* 93(17). 
+Valencia-Herrera, I., et al. (2019). **Molecular properties and evolutionary origins of a parvovirus-derived myosin fusion gene in Guinea pigs.** *[J Virol](https://doi.org/10.1128/jvi.00404-19)* 93(17). 
 
 Dennis, T.P.W., et al. (2018). **Insights into circovirus host range from the genomic fossil record.** *J Virol*, 92(16). [https://doi.org/10.1128/JVI.00145-18](https://doi.org/10.1128/JVI.00145-18)
 
@@ -28,7 +28,7 @@ Blanco-Melo, D., R.J. Gifford, and P.D. Bieniasz (2018). **Reconstruction of a r
 
 Souza, W.M., et al. (2017). **Chapparvoviruses occur in at least three vertebrate classes and have a broad biogeographic distribution.** *J Gen Virol*, 98(2): p. 225-229. 
 
-Blanco-Melo, D., R.J. Gifford, and P.D. Bieniasz (2017). **Co-option of an endogenous retrovirus envelope for host defense in hominid ancestors.** *Elife*, 6. [https://doi.org/10.7554/eLife.22519](https://doi.org/10.7554/eLife.22519)
+Blanco-Melo, D., R.J. Gifford, and P.D. Bieniasz (2017). **Co-option of an endogenous retrovirus envelope for host defense in hominid ancestors.** *[Elife](https://doi.org/10.7554/eLife.22519)*, 6.
 
 Ng, M., et al. (2015). **Filovirus receptor NPC1 contributes to species-specific patterns of ebolavirus susceptibility in bats.** *[Elife](https://doi.org/10.7554/eLife.11785)*, 4. 
 
