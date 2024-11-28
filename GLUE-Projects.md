@@ -1,6 +1,3 @@
-GLUE Projects Utilizing DIGS-for-EVEs Data
-------------------------------------------
-
 Several **[GLUE](https://github.com/giffordlabcvr/gluetools)** projects have been developed in conjunction with the **DIGS-for-EVEs** repository to facilitate in-depth, comparative genomic analysis of viral sequences, including endogenous viral elements (EVEs). These projects provide structured datasets within a relational framework, allowing users to explore both modern and ancient viral lineages, and the evolutionary relationships between viruses and their hosts.
 
 ### Integrating EVEs into Viral Genomics
