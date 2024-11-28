@@ -35,22 +35,6 @@ Researchers and scientists can use the DIGS-for-EVEs catalog as a reference reso
 -   **Analyze Viral Evolution**: Utilize the catalog's phylogenetic data to study the origins and diversification of viral lineages in host genomes.
 -   **Identify Novel EVEs**: Access tools and scripts that can aid in the discovery of new EVE sequences in previously unexamined genome data.
 
-## Utility Scripts and Tools
-
-The DIGS-for-EVEs repository includes a collection of utility scripts designed to help researchers interact with the EVE catalog and perform data analysis tasks. These scripts offer functionalities such as:
-
--   **Namespace Management**: Easily view the used and available namespaces for EVEs to understand their naming conventions.
--   **Data Querying**: Efficiently extract specific information from DIGS databases using previously constructed SQL queries.
-
-
-## Why Study EVEs?
-
-Studying EVEs is crucial for understanding the hidden history of viral infections and their impact on host genomes. By analyzing these viral fossils, researchers can uncover:
-
--   **Evolutionary Patterns**: Insights into how viruses have evolved and adapted to different host species over time.
--   **Host-Virus Interactions**: Evidence of the molecular arms race between viruses and their hosts, shaping immune responses and genetic defenses.
--   **Genomic Innovations**: The role of viral sequences in driving genomic innovation and the emergence of new biological functions in hosts.
-
 
 
 * * * * *
