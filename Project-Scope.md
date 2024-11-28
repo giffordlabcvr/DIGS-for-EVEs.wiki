@@ -8,6 +8,7 @@ The DIGS-for-EVEs project focuses on the systematic identification and annotatio
 
 -   **Host Species Included:** So far the project has focussed on multicellular eukaryotes. Only data from vertebrate animals have been published at this point.
 
+* * * * * 
 
 ## Evolution of the Project Scope
 
@@ -26,6 +27,8 @@ The scope of DIGS-for-EVEs is expected to evolve as the field of genomics advanc
     -   Discriminating EVEs from other types of genomic sequences can be straightforward for some virus groups but challenging for others.
     -   The project initially focuses on the most tractable types of EVEs to establish a robust foundation, with plans to expand into more complex virus groups as the methodology evolves.
 
+* * * * * 
+
 ## Strategy for Expansion
 
 The project's expansion strategy involves a phased approach to broaden the range of virus groups and host species studied. Our goal is to cover the widest possible range of eukaryotic hosts while prioritizing the most accessible and scientifically valuable data. Over time, we plan to:
@@ -33,6 +36,8 @@ The project's expansion strategy involves a phased approach to broaden the range
 -   Extend the analysis to include virus groups with moderately larger genomes as new computational tools and methodologies become available.
 -   Refine the criteria for identifying EVEs to improve accuracy in distinguishing them from other genomic elements, such as transposons and host gene sequences.
 -   Increase the taxonomic breadth of the host species included in the study, incorporating more diverse groups of eukaryotes.
+
+* * * * * 
 
 ## Future Directions
 
