@@ -1,10 +1,14 @@
 Several **[GLUE](https://github.com/giffordlabcvr/gluetools)** projects have been developed in conjunction with the **DIGS-for-EVEs** repository to facilitate in-depth, comparative genomic analysis of viral sequences, including endogenous viral elements (EVEs). These projects provide structured datasets within a relational framework, allowing users to explore both modern and ancient viral lineages, and the evolutionary relationships between viruses and their hosts.
 
-### Integrating EVEs into Viral Genomics
+* * * * *
+
+## Integrating EVEs into Viral Genomics
 
 The integration of EVE data into GLUE projects offers researchers the unique opportunity to examine the viral "fossil record" alongside extant virus sequences. This enables comparative analyses that reveal evolutionary pressures and host-virus co-adaptations that have shaped both viral and host genomes over millions of years. The combination of structured data, command layers, and built-in tools for bioinformatic analysis makes these projects versatile resources for evolutionary biology, paleovirology, and beyond.
 
-### Projects Overview
+* * * * *
+
+## Projects Overview
 
 The following GLUE projects, developed in the Gifford lab, focus on different groups of viruses, incorporating EVE sequences to provide deeper insights into viral evolution:
 
