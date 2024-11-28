@@ -1,5 +1,3 @@
-## Directory Structure
-
 The DIGS-for-EVEs repository is organized to categorize EVE loci based on host species groups, virus subdivisions, and catalog version, as follows: 
 
 ```
