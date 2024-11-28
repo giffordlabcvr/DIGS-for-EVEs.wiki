@@ -51,13 +51,6 @@ Studying EVEs is crucial for understanding the hidden history of viral infection
 -   **Host-Virus Interactions**: Evidence of the molecular arms race between viruses and their hosts, shaping immune responses and genetic defenses.
 -   **Genomic Innovations**: The role of viral sequences in driving genomic innovation and the emergence of new biological functions in hosts.
 
-## Get Involved
-
-DIGS-for-EVEs is an open-ended and collaborative project that continues to evolve as new genomic data and viral discoveries emerge. We welcome contributions from the research community to help expand and refine this resource. To get involved:
-
--   **Contribute Data**: Submit newly identified EVEs or suggest updates to the existing catalog.
--   **Collaborate on Research**: Reach out to discuss potential research collaborations using the DIGS-for-EVEs resource.
--   **Report Issues**: Help us improve by reporting any issues or inconsistencies you find in the catalog.
 
 
 * * * * *
