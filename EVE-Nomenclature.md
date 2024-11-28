@@ -2,6 +2,8 @@
 
 In DIGS-for-EVEs, we have applied a systematic approach to naming non-retroviral endogenous viral elements (EVEs), following [a convention](https://doi.org/10.1186/s12977-018-0442-1) developed for endogenous retroviruses (ERVs). This naming convention helps facilitate clear identification, organization, and comparison of EVEs across different species and research contexts.
 
+* * * * * 
+
 ## Contents
 
 1. [Construction of EVE Nomenclature](#construction-of-eve-nomenclature)
@@ -13,6 +15,8 @@ In DIGS-for-EVEs, we have applied a systematic approach to naming non-retroviral
 4. [Glossary of EVE Types](#glossary-of-eve-types)
    - [DNA Viruses & Retroviruses](#dna-viruses--retroviruses)
    - [RNA Viruses](#rna-viruses)
+
+* * * * * 
 
 ## Construction of EVE Nomenclature
 
@@ -36,6 +40,8 @@ The components of the EVE ID are as follows:
     -   For EVEs known to occur in a single species, the full Latin binomial name is used (e.g., *Myotis daubentonii*). If the EVE is found in multiple species, a taxonomic group name is used to represent that range.
 
 This structured approach enables precise referencing of EVEs and highlights their evolutionary relationships within and across species.
+
+* * * * * 
 
 ## Guidelines for Using EVE Nomenclature
 
@@ -108,6 +114,8 @@ EBLL-CV.10-Myotis
 ```
 EBLL-Cultervirus.10
 ```
+
+* * * * * 
 
 ## Important Considerations
 
