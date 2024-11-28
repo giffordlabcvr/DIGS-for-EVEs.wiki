@@ -13,6 +13,8 @@ DIGS-for-EVEs/
                     └── output/
 ```
 
+* * * * * 
+
 ## Subdirectories
 
 - `eve/`  
@@ -35,7 +37,9 @@ DIGS-for-EVEs/
             
           - `output/`  
             Contains the results and summary of the genome screen.
-            
+
+* * * * * 
+  
 ## Detailed Contents
 
 ### `input/` Directory
@@ -50,3 +54,5 @@ DIGS-for-EVEs/
 - Tables exported from screening databases (includes `digs_results` table with nucleotide sequences of EVE loci).
 - Summary statistics desribing screening results.
 - A catalog of endogenous viral element loci identified within this host group.
+
+* * * * * 
