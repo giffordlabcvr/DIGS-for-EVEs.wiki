@@ -10,7 +10,7 @@ This page provides descriptions of and links to DIGS input and output files.
 
 ### Non-retroviral Input 
 
-* [Probes used](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/probes)
+* [Probes used](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/input/RV-RT-probes.faa)
 * [Reference libraries](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/references)
 * [Control file](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/eve_vertebrates.ctl)
 
