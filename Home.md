@@ -10,6 +10,8 @@ The DIGS-for-EVEs repository offers a meticulously curated catalog of EVE sequen
 
 By providing organized, accessible data, DIGS-for-EVEs aims to support research into the evolutionary history of viruses and their lasting genetic impact on their hosts.
 
+* * * * * 
+
 ## Project Goals
 
 DIGS-for-EVEs aims to make the viral fossil record more accessible to researchers by:
@@ -18,12 +20,16 @@ DIGS-for-EVEs aims to make the viral fossil record more accessible to researcher
 -   **Standardizing EVE Nomenclature**: Applying a consistent naming convention to ensure that each EVE can be accurately identified and compared across different species and research contexts.
 -   **Facilitating Comparative Genomic Analysis**: Providing tools and resources to support the study of orthologous and paralogous relationships among EVEs in different species.
 
+* * * * * 
+
 ## Key Features
 
 -   **Systematic Identification**: EVEs in this catalog were identified using **Database-Integrated Genome Screening (DIGS)**, a high-throughput computational approach that can be used to systematically screen WGS data for viral sequences, capturing hits in a relational database.
 -   **Curated Annotations**: Each EVE is annotated with information about its viral origin, host species, genomic location, and evolutionary relationships.
 -   **Phylogenetic Analysis**: In-depth phylogenetic investigations were conducted to classify EVEs into appropriate virus taxonomic groups and to reveal their evolutionary history.
 -   **Ortholog Detection**: Comparative genomic analysis was performed to identify orthologous EVE loci in different species, enhancing our understanding of their evolutionary significance.
+
+* * * * * 
 
 ## How to Use DIGS-for-EVEs
 
@@ -34,15 +40,4 @@ Researchers and scientists can use the DIGS-for-EVEs catalog as a reference reso
 -   **Identify Novel EVEs**: Access tools and scripts that can aid in the discovery of new EVE sequences in previously unexamined genome data.
 
 
-
 * * * * *
-
-
-
-
-
-
-
-
-
-
