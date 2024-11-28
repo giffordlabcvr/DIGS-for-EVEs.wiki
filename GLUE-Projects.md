@@ -21,12 +21,10 @@ The following GLUE projects, developed in the Gifford lab, focus on different gr
 
 -   **[Filovirus-GLUE](https://github.com/giffordlabcvr/Filovirus-GLUE)**: Focused on filoviruses, such as Ebola and Marburg viruses, this project integrates EVEs to investigate the deep evolutionary roots of this viral family and their co-evolution with vertebrate hosts.
 
-### Expanding the Reach of Viral Genomic Analysis
-
-Each of these projects leverages the powerful data management and analysis capabilities of GLUE, allowing researchers to go beyond basic sequence comparisons. By incorporating EVE data from the DIGS-for-EVEs repository, these projects not only support investigations into viral evolution but also open up new avenues for exploring how ancient viral elements have contributed to the genetic diversity and adaptation of their hosts.
-
-* * * * *
-
 These GLUE projects can serve as foundational resources for the study of viral evolution, enabling both general comparative genomics and specific inquiries into the role of EVEs in shaping viral and host genomes. Researchers can use these projects as-is or develop additional layers to focus on more detailed questions or specific viral lineages
+
+
+
+
 
 * * * * *
