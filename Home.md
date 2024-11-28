@@ -59,10 +59,6 @@ DIGS-for-EVEs is an open-ended and collaborative project that continues to evolv
 -   **Collaborate on Research**: Reach out to discuss potential research collaborations using the DIGS-for-EVEs resource.
 -   **Report Issues**: Help us improve by reporting any issues or inconsistencies you find in the catalog.
 
-## Stay Updated
-
-As the field of genomics advances, DIGS-for-EVEs will be continuously updated to include the latest data and insights. Stay tuned for updates on newly identified EVEs, revised classifications, and expanded datasets.
-
 
 * * * * *
 
