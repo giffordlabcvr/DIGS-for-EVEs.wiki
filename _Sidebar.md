@@ -10,10 +10,6 @@
 2.  **[[DIGS Input / Output]]**
 3.  **[[EVE Catalogs]]**
 
-## Scripts
-
-
-
 ## Reference
 
 1.  **[[EVE Types]]**
