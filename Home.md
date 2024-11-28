@@ -4,15 +4,9 @@
 
 ### Welcome to DIGS-for-EVEs: Revealing the Viral Fossil Record
 
-<br>
-
 Endogenous viral elements (EVEs) are viral DNA fragments that have become permanently integrated into the genomes of host organisms as a result of ancient viral infections, and are inherited across generations. Many of these sequences are millions of years old, and these ancient viral remnants effectively serve as a viral **“fossil record”** preserving invaluable information about past viral lineages and their historical interactions with hosts. Studying EVEs sheds light on viral evolution, host-virus co-evolution, and the long-term influence of viral infections on the genetic diversity of eukaryotes.
 
-<br>
-
 The DIGS-for-EVEs repository offers a meticulously curated catalog of EVE sequences identified from publicly available genomic data, using the **[Database-Integrated Genome Screening (DIGS) Tool](https://giffordlabcvr.github.io/DIGS-tool/)**.
-
-<br>
 
 By providing organized, accessible data, DIGS-for-EVEs aims to support research into the evolutionary history of viruses and their lasting genetic impact on their hosts.
 
