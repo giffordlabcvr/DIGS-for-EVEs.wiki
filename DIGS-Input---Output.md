@@ -29,10 +29,10 @@ This page provides descriptions of and links to DIGS input and output files.
 
 ### Retrovirus Output
 
-* [DIGS results raw table](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/output/eve-catalog/eve-nonrv-vertebrata-v1.0.tsv)
-* [DIGS database dump file](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/output/db-export)
+* [DIGS results raw table](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/output/)
+* [DIGS database dump file](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/output/)
 * EVE catalog
-* [EVE FASTA](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/output/eve-catalog/eve-nonrv-vertebrata-v1.0.fas)
+* [EVE FASTA](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/output/)
 
 
 * * * * *
