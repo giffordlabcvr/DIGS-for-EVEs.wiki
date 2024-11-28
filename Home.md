@@ -10,8 +10,6 @@ The DIGS-for-EVEs repository offers a meticulously curated catalog of EVE sequen
 
 By providing organized, accessible data, DIGS-for-EVEs aims to support research into the evolutionary history of viruses and their lasting genetic impact on their hosts.
 
-<br>
-
 ## Project Goals
 
 DIGS-for-EVEs aims to make the viral fossil record more accessible to researchers by:
