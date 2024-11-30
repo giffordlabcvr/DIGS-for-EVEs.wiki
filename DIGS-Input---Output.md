@@ -31,7 +31,7 @@ Retrovirus Data
 
 ### Inputs
 
--   **[Probes Used](https://github.com/giffordlabcvr/DIGS-for-EVEs/tree/main/eve/animals/vertebrates/nonretroviral/version-1.0/input/references)**
+-   **[Probes Used](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/input/RV-RT-probes.faa)**
 -   **[Reference Libraries](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/input/RV-RT-references.faa)**
 -   **[Control File](https://github.com/giffordlabcvr/DIGS-for-EVEs/blob/main/eve/animals/vertebrates/retrovirus-rt/version-1.0/input/erv_rt.ctl)**
 
